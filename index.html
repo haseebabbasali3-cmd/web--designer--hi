@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Haseeb Abbas Web Studio | Professional Web Designer in Gujranwala</title>
+    <meta name="description" content="Haseeb Abbas Web Studio offers responsive web design, custom React and WordPress websites, e-commerce solutions, price estimation, and WhatsApp consultation in Gujranwala.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="author" content="Haseeb Abbas Web Studio">
+    <link rel="canonical" href="https://YOUR-DOMAIN-HERE.com/">
+
+    <!-- Open Graph Metadata -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Haseeb Abbas Web Studio | Professional Web Designer">
+    <meta property="og:description" content="Modern, fast, responsive, and SEO-friendly websites in React, WordPress, and E-Commerce. Based in Gujranwala Islam City Town.">
+    <meta property="og:url" content="https://YOUR-DOMAIN-HERE.com/">
+    <meta property="og:site_name" content="Haseeb Abbas Web Studio">
+
+    <!-- Security & Browser Hints -->
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta http-equiv="X-XSS-Protection" content="1; mode=block">
+    <meta name="theme-color" content="#080B14">
+
+    <!-- Preconnects & Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Permanent+Marker&family=Fira+Code:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"></noscript>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        darkBg: '#080B14',
+                        cardBg: '#101625',
+                        neonCyan: '#00f2fe',
+                        neonMagenta: '#ff007f',
+                        neonBlue: '#4facfe',
+                        accentGreen: '#00e676'
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        brush: ['Permanent Marker', 'cursive'],
+                        code: ['Fira Code', 'monospace']
+                    },
+                    boxShadow: {
+                        'neon-cyan': '0 0 25px rgba(0, 242, 254, 0.4)',
+                        'neon-pink': '0 0 25px rgba(255, 0, 127, 0.4)',
+                        'glow-lg': '0 0 50px rgba(0, 242, 254, 0.25)'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "Haseeb Abbas Web Studio",
+      "description": "Web design and development studio specializing in custom React, WordPress, E-Commerce, and responsive websites.",
+      "url": "https://YOUR-DOMAIN-HERE.com/",
+      "telephone": [
+        "+923270325225",
+        "+923177265790"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Islam City Town",
+        "addressLocality": "Gujranwala",
+        "addressCountry": "PK"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "Gujranwala"
+      },
+      "sameAs": [
+        "https://wa.me/923270325225"
+      ]
+    }
+    </script>
+
+    <style>
+        body {
+            background-color: #080B14;
+            color: #f3f4f6;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .light-mode {
+            background-color: #f8fafc !important;
+            color: #0f172a !important;
+        }
+
+        .light-mode .glass-panel {
+            background: rgba(255, 255, 255, 0.85) !important;
+            border-color: rgba(0, 0, 0, 0.1) !important;
+            color: #0f172a !important;
+        }
+
+        .light-mode .text-white {
+            color: #0f172a !important;
+        }
+
+        .light-mode .text-gray-300, .light-mode .text-gray-400 {
+            color: #475569 !important;
+        }
+
+        .light-mode .bg-darkBg {
+            background-color: #e2e8f0 !important;
+        }
+
+        .neon-text-cyan {
+            text-shadow: 0 0 12px rgba(0, 242, 254, 0.6), 0 0 24px rgba(0, 242, 254, 0.3);
+        }
+
+        .neon-text-pink {
+            text-shadow: 0 0 12px rgba(255, 0, 127, 0.6), 0 0 24px rgba(255, 0, 127, 0.3);
+        }
+
+        .glass-panel {
+            background: rgba(16, 22, 37, 0.75);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .cyber-border {
+            position: relative;
+            background: linear-gradient(#101625, #101625) padding-box,
+                        linear-gradient(135deg, #00f2fe, #ff007f) border-box;
+            border: 2px solid transparent;
+        }
+
+        @keyframes pulseGlow {
+            0%, 100% { opacity: 0.6; transform: scale(1); }
+            50% { opacity: 1; transform: scale(1.03); }
+        }
+
+        .animate-pulse-glow {
+            animation: pulseGlow 4s infinite ease-in-out;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased overflow-x-hidden selection:bg-neonMagenta selection:text-white" id="body-root">
+
+    <!-- Floating Security Toast Alert -->
+    <div id="security-toast" role="status" aria-live="polite" class="fixed bottom-6 right-6 z-50 transform translate-y-32 opacity-0 transition-all duration-300 pointer-events-none">
+        <div class="glass-panel border-l-4 border-neonMagenta text-white px-5 py-4 rounded-xl shadow-2xl flex items-center gap-3">
+            <i class="fa-solid fa-shield-halved text-neonMagenta text-xl" aria-hidden="true"></i>
+            <div>
+                <div class="font-bold text-sm">Security Protection Shield</div>
+                <p id="toast-message" class="text-xs text-gray-300">Action blocked: Content protected.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quick Floating WhatsApp Action Button -->
+    <a href="https://wa.me/923270325225" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" class="fixed bottom-6 left-6 z-50 w-14 h-14 rounded-full bg-accentGreen text-black flex items-center justify-center text-3xl shadow-lg hover:scale-110 hover:shadow-neon-cyan transition duration-300">
+        <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+    </a>
+
+    <!-- Top Navigation -->
+    <header>
+        <nav aria-label="Primary Navigation" class="fixed top-0 left-0 right-0 z-40 glass-panel border-b border-white/10 px-4 lg:px-12 py-3 transition-all duration-300">
+            <div class="max-w-7xl mx-auto flex justify-between items-center">
+                <a href="#home" class="flex items-center gap-2 group">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-neonCyan to-neonMagenta flex items-center justify-center font-bold text-black text-xl shadow-neon-cyan">
+                        H
+                    </div>
+                    <div>
+                        <span class="font-extrabold text-lg tracking-wider block leading-tight text-white group-hover:text-neonCyan transition">HASEEB<span class="text-neonMagenta">.</span>WEB STUDIO</span>
+                        <span class="text-[10px] tracking-widest text-gray-400 uppercase font-code">Professional Web Studio</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Nav Links -->
+                <div class="hidden md:flex items-center gap-7 text-xs font-semibold uppercase tracking-wider text-gray-300">
+                    <a href="#home" class="hover:text-neonCyan transition">Home</a>
+                    <a href="#services" class="hover:text-neonCyan transition">Services</a>
+                    <a href="#portfolio" class="hover:text-neonCyan transition">Portfolio</a>
+                    <a href="#estimator" class="hover:text-neonCyan transition">Price Estimator</a>
+                    <a href="#tools" class="hover:text-neonCyan transition">Client Tools</a>
+                    <a href="#faq" class="hover:text-neonCyan transition">FAQs</a>
+                    <a href="#contact" class="hover:text-neonCyan transition">Contact</a>
+                </div>
+
+                <!-- Controls (Theme Toggle + Order Button) -->
+                <div class="flex items-center gap-3">
+                    <button type="button" onclick="toggleTheme()" class="w-10 h-10 rounded-xl glass-panel border border-white/10 flex items-center justify-center text-neonCyan hover:border-neonCyan transition" title="Toggle Theme" aria-label="Toggle Light or Dark Theme">
+                        <i class="fa-solid fa-moon text-sm" id="theme-icon" aria-hidden="true"></i>
+                    </button>
+
+                    <a href="#contact" class="px-5 py-2.5 rounded-full bg-gradient-to-r from-neonCyan to-neonMagenta text-black font-extrabold text-xs tracking-wider uppercase hover:shadow-neon-pink transition duration-300 transform hover:-translate-y-0.5">
+                        Order Now
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="relative min-h-screen pt-28 pb-16 px-4 lg:px-12 flex items-center justify-center overflow-hidden">
+            <div class="absolute top-1/4 left-10 w-96 h-96 bg-neonCyan/15 rounded-full filter blur-[120px] pointer-events-none"></div>
+            <div class="absolute bottom-10 right-10 w-96 h-96 bg-neonMagenta/15 rounded-full filter blur-[120px] pointer-events-none"></div>
+
+            <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
+
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass-panel border border-neonCyan/30 text-neonCyan text-xs font-semibold tracking-wider uppercase">
+                        <span class="w-2 h-2 rounded-full bg-neonCyan animate-ping"></span>
+                        Modern • Fast • Responsive • SEO Friendly
+                    </div>
+
+                    <div class="space-y-2">
+                        <p class="font-brush text-neonMagenta text-2xl lg:text-3xl rotate-[-2deg] tracking-wide">
+                            Your Vision, My Code
+                        </p>
+                        <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight text-white leading-none">
+                            Professional <br>
+                            <span class="bg-gradient-to-r from-neonCyan via-white to-neonMagenta bg-clip-text text-transparent neon-text-cyan">
+                                WEB DESIGNER
+                            </span>
+                        </h1>
+                    </div>
+
+                    <p class="text-gray-300 text-base sm:text-lg max-w-2xl font-light">
+                        Turning your business ideas into high-converting modern websites. Specialized in custom React, WordPress, E-Commerce, and high-security web architecture.
+                    </p>
+
+                    <!-- Animated Experience Counters -->
+                    <div class="grid grid-cols-3 gap-4 pt-2">
+                        <div class="glass-panel p-4 rounded-2xl border-l-2 border-neonCyan text-left">
+                            <div class="text-2xl font-extrabold text-neonCyan font-code" id="cnt-projects">0+</div>
+                            <p class="text-[11px] text-gray-400 font-semibold uppercase">Completed Websites</p>
+                        </div>
+                        <div class="glass-panel p-4 rounded-2xl border-l-2 border-neonMagenta text-left">
+                            <div class="text-2xl font-extrabold text-neonMagenta font-code" id="cnt-clients">0%</div>
+                            <p class="text-[11px] text-gray-400 font-semibold uppercase">Client Satisfaction</p>
+                        </div>
+                        <div class="glass-panel p-4 rounded-2xl border-l-2 border-accentGreen text-left">
+                            <div class="text-2xl font-extrabold text-accentGreen font-code" id="cnt-speed">100%</div>
+                            <p class="text-[11px] text-gray-400 font-semibold uppercase">Responsive Speed</p>
+                        </div>
+                    </div>
+
+                    <!-- Action CTAs -->
+                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#contact" class="px-8 py-4 rounded-xl bg-gradient-to-r from-neonMagenta to-neonCyan text-black font-extrabold text-sm uppercase tracking-wider hover:shadow-neon-pink transition transform hover:scale-105 flex items-center gap-3">
+                            <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+                            <span>Start Your Project</span>
+                        </a>
+                        <a href="#estimator" class="px-8 py-4 rounded-xl glass-panel border border-white/20 text-white font-bold text-sm hover:border-neonCyan hover:text-neonCyan transition">
+                            Instant Price Calculator
+                        </a>
+                    </div>
+
+                    <!-- Contact Pills -->
+                    <div class="pt-4 flex flex-wrap justify-center lg:justify-start gap-3 text-xs font-code">
+                        <a href="tel:03270325225" class="px-3 py-1.5 rounded-lg glass-panel text-gray-300 border border-white/10 hover:border-neonCyan flex items-center gap-2">
+                            <i class="fa-solid fa-phone text-neonCyan" aria-hidden="true"></i> 03270325225 / 03177265790
+                        </a>
+                        <span class="px-3 py-1.5 rounded-lg glass-panel text-gray-300 border border-white/10 flex items-center gap-2">
+                            <i class="fa-solid fa-location-dot text-neonMagenta" aria-hidden="true"></i> Gujranwala Islam City Town
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Banner Poster Showcase -->
+                <div class="lg:col-span-5 flex justify-center">
+                    <div class="relative group max-w-md w-full">
+                        <div class="absolute -inset-1 bg-gradient-to-r from-neonCyan via-neonMagenta to-neonBlue rounded-2xl filter blur-lg opacity-75 group-hover:opacity-100 transition duration-1000 animate-pulse-glow"></div>
+
+                        <div class="relative rounded-2xl overflow-hidden border-2 border-white/20 bg-darkBg shadow-2xl aspect-[4/5] flex items-center justify-center p-6 text-center">
+                            <div class="space-y-4">
+                                <div class="w-16 h-16 mx-auto rounded-2xl bg-gradient-to-tr from-neonCyan to-neonMagenta flex items-center justify-center text-black font-extrabold text-2xl shadow-neon-cyan">
+                                    H
+                                </div>
+                                <p class="font-code text-xs uppercase tracking-widest text-neonCyan">Haseeb Abbas Web Studio</p>
+                                <h2 class="text-2xl font-extrabold text-white">Custom Web, React &amp; WordPress</h2>
+                                <p class="text-xs text-gray-300 max-w-xs mx-auto">
+                                    Replace this showcase card with your compressed studio poster image (&lt;img src="assets/banner.webp" alt="Haseeb Abbas Web Studio custom web design showcase" width="800" height="1000" loading="eager"&gt;) for production.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="py-20 px-4 lg:px-12 relative z-10">
+            <div class="max-w-7xl mx-auto space-y-12">
+                <div class="text-center max-w-2xl mx-auto space-y-3">
+                    <span class="font-code text-xs uppercase tracking-widest text-neonCyan">Core Capabilities</span>
+                    <h2 class="text-3xl sm:text-5xl font-extrabold text-white">Web Design &amp; Development Services</h2>
+                    <p class="text-gray-400 text-sm sm:text-base">Clean code, mobile-first layouts, and search-friendly architecture tailored to business goals.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <article class="glass-panel p-6 rounded-2xl border border-white/10 space-y-3">
+                        <div class="w-11 h-11 rounded-xl bg-neonCyan/15 text-neonCyan flex items-center justify-center text-lg">
+                            <i class="fa-brands fa-react" aria-hidden="true"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white">Custom Web &amp; React Apps</h3>
+                        <p class="text-sm text-gray-300">Fast, interactive frontends and modern web interfaces built with clean component structure and responsive design.</p>
+                    </article>
+
+                    <article class="glass-panel p-6 rounded-2xl border border-white/10 space-y-3">
+                        <div class="w-11 h-11 rounded-xl bg-neonMagenta/15 text-neonMagenta flex items-center justify-center text-lg">
+                            <i class="fa-brands fa-wordpress" aria-hidden="true"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white">WordPress &amp; E-Commerce</h3>
+                        <p class="text-sm text-gray-300">Manageable business sites and online stores designed for easy updates, clear product presentation, and conversion.</p>
+                    </article>
+
+                    <article class="glass-panel p-6 rounded-2xl border border-white/10 space-y-3">
+                        <div class="w-11 h-11 rounded-xl bg-accentGreen/15 text-accentGreen flex items-center justify-center text-lg">
+                            <i class="fa-solid fa-magnifying-glass-chart" aria-hidden="true"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white">SEO-Ready &amp; High Security</h3>
+                        <p class="text-sm text-gray-300">Semantic markup, structured metadata, fast loading performance, and practical web protection practices.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="py-20 px-4 lg:px-12 relative z-10">
+            <div class="max-w-7xl mx-auto space-y-12">
+                <div class="text-center max-w-2xl mx-auto space-y-3">
+                    <span class="font-code text-xs uppercase tracking-widest text-neonMagenta">Selected Work</span>
+                    <h2 class="text-3xl sm:text-5xl font-extrabold text-white">Recent Project Categories</h2>
+                    <p class="text-gray-400 text-sm sm:text-base">Explore project types built across business landing pages, stores, and custom interactive tools.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <article class="glass-panel p-6 rounded-2xl cyber-border space-y-2">
+                        <span class="font-code text-xs text-neonCyan">Business &amp; Agency</span>
+                        <h3 class="text-lg font-bold text-white">Service &amp; Brand Showcases</h3>
+                        <p class="text-sm text-gray-300">Structured service sections, clear value propositions, and direct inquiry paths via form and WhatsApp.</p>
+                    </article>
+
+                    <article class="glass-panel p-6 rounded-2xl cyber-border space-y-2">
+                        <span class="font-code text-xs text-neonMagenta">Online Retail</span>
+                        <h3 class="text-lg font-bold text-white">E-Commerce Storefronts</h3>
+                        <p class="text-sm text-gray-300">Product-focused layouts engineered for mobile shoppers and straightforward catalog browsing.</p>
+                    </article>
+
+                    <article class="glass-panel p-6 rounded-2xl cyber-border space-y-2">
+                        <span class="font-code text-xs text-accentGreen">Interactive Web</span>
+                        <h3 class="text-lg font-bold text-white">Calculators &amp; Web Utilities</h3>
+                        <p class="text-sm text-gray-300">Browser-based tools and calculators with instant feedback and responsive controls.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Price Estimator Section -->
+        <section id="estimator" class="py-20 px-4 lg:px-12 relative z-10">
+            <div class="max-w-4xl mx-auto glass-panel p-8 rounded-3xl border border-white/10 space-y-6">
+                <div class="space-y-2 text-center">
+                    <span class="font-code text-xs uppercase tracking-widest text-neonCyan">Interactive Estimator</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-white">Instant Project Scope &amp; Estimate</h2>
+                    <p class="text-sm text-gray-400">Select your project type and add-ons to preview an estimated scope and send details directly to WhatsApp.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <label for="est-type" class="block text-xs font-code uppercase text-gray-300 mb-2">Website Type</label>
+                        <select id="est-type" onchange="calculateEstimate()" class="w-full px-4 py-3 rounded-xl bg-darkBg border border-white/15 text-white text-sm focus:border-neonCyan focus:outline-none">
+                            <option value="150" data-label="Business / Landing Website">Business / Landing Website ($150 base)</option>
+                            <option value="250" data-label="WordPress / Custom Site">WordPress / Custom Site ($250 base)</option>
+                            <option value="350" data-label="E-Commerce Store">E-Commerce Store ($350 base)</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="est-pages" class="block text-xs font-code uppercase text-gray-300 mb-2">Estimated Pages / Views</label>
+                        <select id="est-pages" onchange="calculateEstimate()" class="w-full px-4 py-3 rounded-xl bg-darkBg border border-white/15 text-white text-sm focus:border-neonCyan focus:outline-none">
+                            <option value="0" data-label="1–5 Pages">1–5 Pages (Included)</option>
+                            <option value="80" data-label="6–10 Pages">6–10 Pages (+$80)</option>
+                            <option value="160" data-label="11+ Pages">11+ Pages (+$160)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap gap-6 pt-1 text-sm text-gray-300">
+                    <label class="inline-flex items-center gap-2 cursor-pointer">
+                        <input type="checkbox" id="est-seo" onchange="calculateEstimate()" checked class="accent-neonCyan">
+                        <span>On-Page SEO &amp; Schema Setup (+$50)</span>
+                    </label>
+                    <label class="inline-flex items-center gap-2 cursor-pointer">
+                        <input type="checkbox" id="est-calc" onchange="calculateEstimate()" class="accent-neonMagenta">
+                        <span>Custom Calculator / Interactive Tool (+$75)</span>
+                    </label>
+                </div>
+
+                <div class="p-5 rounded-2xl bg-darkBg/90 border border-neonCyan/30 flex flex-col sm:flex-row items-center justify-between gap-4">
+                    <div>
+                        <span class="text-xs font-code uppercase text-gray-400 block">Estimated Starting Scope</span>
+                        <div id="est-total" class="text-3xl font-extrabold text-neonCyan font-code">$200</div>
+                        <p id="est-summary" class="text-xs text-gray-400 mt-1">Business / Landing Website • 1–5 Pages • On-Page SEO &amp; Schema Setup</p>
+                    </div>
+                    <button type="button" onclick="sendEstimateToWhatsApp()" class="px-6 py-3.5 rounded-xl bg-accentGreen text-black font-extrabold text-xs uppercase tracking-wider hover:opacity-90 transition flex items-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-base" aria-hidden="true"></i>
+                        <span>Send Estimate on WhatsApp</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Client Tools Section -->
+        <section id="tools" class="py-20 px-4 lg:px-12 relative z-10">
+            <div class="max-w-7xl mx-auto space-y-10">
+                <div class="text-center max-w-2xl mx-auto space-y-2">
+                    <span class="font-code text-xs uppercase tracking-widest text-neonCyan">Client Workflow</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-white">Client Tools &amp; Launch Readiness</h2>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="glass-panel p-6 rounded-2xl border border-white/10 space-y-2">
+                        <h3 class="text-lg font-bold text-white">Direct WhatsApp Project Brief</h3>
+                        <p class="text-sm text-gray-300">Share reference links, target pages, and launch goals directly on WhatsApp at <span class="font-code text-neonCyan">03270325225</span> or <span class="font-code text-neonCyan">03177265790</span>.</p>
+                    </div>
+                    <div class="glass-panel p-6 rounded-2xl border border-white/10 space-y-2">
+                        <h3 class="text-lg font-bold text-white">Responsive &amp; SEO Checklist</h3>
+                        <p class="text-sm text-gray-300">Every build is checked across desktop and mobile viewports with clean metadata, headings, and structured data ready for search console verification.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQs Section -->
+        <section id="faq" class="py-20 px-4 lg:px-12 relative z-10">
+            <div class="max-w-4xl mx-auto space-y-8">
+                <div class="text-center space-y-2">
+                    <span class="font-code text-xs uppercase tracking-widest text-neonMagenta">Answers</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-white">Frequently Asked Questions</h2>
+                </div>
+
+                <div class="space-y-4">
+                    <details class="glass-panel p-5 rounded-2xl border border-white/10" open>
+                        <summary class="font-bold text-white cursor-pointer">Where is Haseeb Abbas Web Studio located?</summary>
+                        <p class="text-sm text-gray-300 mt-2">The studio is based in Gujranwala Islam City Town, working with clients locally and remotely.</p>
+                    </details>
+                    <details class="glass-panel p-5 rounded-2xl border border-white/10">
+                        <summary class="font-bold text-white cursor-pointer">Do you build responsive and SEO-friendly websites?</summary>
+                        <p class="text-sm text-gray-300 mt-2">Yes. Layouts are built to adapt to mobile, tablet, and desktop screens with semantic structure, metadata, and structured data. Search visibility and indexing depend on search engine crawling and ongoing site factors rather than guaranteed rankings.</p>
+                    </details>
+                    <details class="glass-panel p-5 rounded-2xl border border-white/10">
+                        <summary class="font-bold text-white cursor-pointer">How can I request a quote or start a project?</summary>
+                        <p class="text-sm text-gray-300 mt-2">Use the project form below, calculate a starting estimate above, or message directly on WhatsApp.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-20 px-4 lg:px-12 relative z-10">
+            <div class="max-w-4xl mx-auto glass-panel p-8 rounded-3xl border border-white/10 space-y-6">
+                <div class="text-center space-y-2">
+                    <span class="font-code text-xs uppercase tracking-widest text-neonCyan">Get In Touch</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-white">Start Your Website Project</h2>
+                    <p class="text-sm text-gray-400">Gujranwala Islam City Town • Call or WhatsApp: <span class="font-code text-white">03270325225</span> / <span class="font-code text-white">03177265790</span></p>
+                </div>
+
+                <form id="contact-form" onsubmit="handleContactSubmit(event)" class="space-y-4">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label for="client-name" class="block text-xs font-code uppercase text-gray-300 mb-1">Your Name</label>
+                            <input type="text" id="client-name" required placeholder="Enter your name" class="w-full px-4 py-3 rounded-xl bg-darkBg border border-white/15 text-white text-sm focus:border-neonCyan focus:outline-none">
+                        </div>
+                        <div>
+                            <label for="client-phone" class="block text-xs font-code uppercase text-gray-300 mb-1">Phone / WhatsApp</label>
+                            <input type="text" id="client-phone" required placeholder="Your contact number" class="w-full px-4 py-3 rounded-xl bg-darkBg border border-white/15 text-white text-sm focus:border-neonCyan focus:outline-none">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label for="client-message" class="block text-xs font-code uppercase text-gray-300 mb-1">Project Details</label>
+                        <textarea id="client-message" rows="4" required placeholder="Tell me about your website goals, pages, or features..." class="w-full px-4 py-3 rounded-xl bg-darkBg border border-white/15 text-white text-sm focus:border-neonCyan focus:outline-none"></textarea>
+                    </div>
+
+                    <div class="flex flex-wrap items-center gap-4 pt-2">
+                        <button type="submit" class="px-7 py-3.5 rounded-xl bg-gradient-to-r from-neonMagenta to-neonCyan text-black font-extrabold text-xs uppercase tracking-wider hover:shadow-neon-pink transition">
+                            Send via WhatsApp
+                        </button>
+                        <a href="https://wa.me/923270325225" target="_blank" rel="noopener noreferrer" class="px-6 py-3.5 rounded-xl glass-panel border border-white/20 text-white font-bold text-xs uppercase tracking-wider hover:border-accentGreen transition">
+                            Direct WhatsApp Chat
+                        </a>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/10 py-8 px-4 lg:px-12 text-center text-xs text-gray-400">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+            <p class="font-code">© <span id="year-now">2026</span> Haseeb Abbas Web Studio • Gujranwala Islam City Town</p>
+            <div class="flex flex-wrap items-center justify-center gap-5">
+                <a href="#services" class="hover:text-neonCyan transition">Services</a>
+                <a href="#portfolio" class="hover:text-neonCyan transition">Portfolio</a>
+                <a href="#estimator" class="hover:text-neonCyan transition">Price Estimator</a>
+                <a href="#contact" class="hover:text-neonCyan transition">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('year-now').textContent = new Date().getFullYear();
+
+        function showSecurityToast(msg) {
+            const toast = document.getElementById('security-toast');
+            const toastMsg = document.getElementById('toast-message');
+            if (!toast || !toastMsg) return;
+            toastMsg.textContent = msg;
+            toast.classList.remove('translate-y-32', 'opacity-0');
+            toast.classList.add('translate-y-0', 'opacity-100');
+            clearTimeout(window.__toastTimer);
+            window.__toastTimer = setTimeout(() => {
+                toast.classList.remove('translate-y-0', 'opacity-100');
+                toast.classList.add('translate-y-32', 'opacity-0');
+            }, 2600);
+        }
+
+        function toggleTheme() {
+            const body = document.getElementById('body-root');
+            const icon = document.getElementById('theme-icon');
+            body.classList.toggle('light-mode');
+            if (body.classList.contains('light-mode')) {
+                icon.classList.remove('fa-moon');
+                icon.classList.add('fa-sun');
+            } else {
+                icon.classList.remove('fa-sun');
+                icon.classList.add('fa-moon');
+            }
+        }
+
+        function animateCounter(id, target, suffix) {
+            const el = document.getElementById(id);
+            if (!el) return;
+            let current = 0;
+            const steps = 25;
+            const increment = target / steps;
+            const timer = setInterval(() => {
+                current += increment;
+                if (current >= target) {
+                    el.textContent = `${target}${suffix}`;
+                    clearInterval(timer);
+                } else {
+                    el.textContent = `${Math.floor(current)}${suffix}`;
+                }
+            }, 30);
+        }
+
+        function getEstimateDetails() {
+            const typeEl = document.getElementById('est-type');
+            const pagesEl = document.getElementById('est-pages');
+            const seoChecked = document.getElementById('est-seo').checked;
+            const calcChecked = document.getElementById('est-calc').checked;
+
+            const basePrice = Number(typeEl.value || 0);
+            const pagesPrice = Number(pagesEl.value || 0);
+            const seoPrice = seoChecked ? 50 : 0;
+            const calcPrice = calcChecked ? 75 : 0;
+            const total = basePrice + pagesPrice + seoPrice + calcPrice;
+
+            const parts = [
+                typeEl.options[typeEl.selectedIndex].dataset.label,
+                pagesEl.options[pagesEl.selectedIndex].dataset.label
+            ];
+            if (seoChecked) parts.push('On-Page SEO & Schema Setup');
+            if (calcChecked) parts.push('Custom Calculator / Interactive Tool');
+
+            return { total, summary: parts.join(' • ') };
+        }
+
+        function calculateEstimate() {
+            const { total, summary } = getEstimateDetails();
+            document.getElementById('est-total').textContent = `$${total}`;
+            document.getElementById('est-summary').textContent = summary;
+        }
+
+        function sendEstimateToWhatsApp() {
+            const { total, summary } = getEstimateDetails();
+            const text = encodeURIComponent(`Hello Haseeb Abbas Web Studio, I'd like a quote for: ${summary} (Estimated starting scope: $${total}).`);
+            window.open(`https://wa.me/923270325225?text=${text}`, '_blank', 'noopener,noreferrer');
+        }
+
+        function handleContactSubmit(event) {
+            event.preventDefault();
+            const name = document.getElementById('client-name').value.trim();
+            const phone = document.getElementById('client-phone').value.trim();
+            const message = document.getElementById('client-message').value.trim();
+            const text = encodeURIComponent(`Name: ${name}\nPhone: ${phone}\nProject Details: ${message}`);
+            window.open(`https://wa.me/923270325225?text=${text}`, '_blank', 'noopener,noreferrer');
+        }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            animateCounter('cnt-projects', 50, '+');
+            animateCounter('cnt-clients', 100, '%');
+            animateCounter('cnt-speed', 100, '%');
+            calculateEstimate();
+        });
+    </script>
+</body>
+</html>
